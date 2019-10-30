@@ -11,5 +11,4 @@ Hamster-lite is a time tracking tool for individuals. It helps you to keep track
 
 ### Screenshots
 <img src="http://dekoppel.eu/hamster/hamster-overview1.png" width="500">
-<img src="http://dekoppel.eu/hamster/hamster-overview2.png" width="500">
 <img src="http://dekoppel.eu/hamster/hamster-edit.png" width="500">
