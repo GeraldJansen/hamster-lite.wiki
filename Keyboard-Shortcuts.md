@@ -21,8 +21,10 @@ and select the activity.
 be resumed (i.e. its details will be cloned, aside from the start time). Same as
 the `+` button in the action bar.
 
-`Ctrl`+`N` or `Ctrl`+`R`: Specifically create a New activity from scratch or
-Resume an existing selected activity. `Enter` is the same as `Ctrl`+`R`.
+`Enter` or `Ctrl`+`R`: Resume an existing selected activity. 
+`Enter` is the same as `Return`.
+
+`Ctrl`+`N`: Create a New activity from scratch.
 
 `Ctrl`+`Enter` or `Ctrl`+`E`: Edit/Update the selected activity if any. 
 Same as double click.
